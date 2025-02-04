@@ -19,6 +19,10 @@
 - **OpenAPI (Swagger)** — для автоматической генерации документации API.
 - **Caffeine** — библиотека для кэширования данных.
 
+## Документация проекта
+[Открыть файл Javadoc](https://github.com/goodmn79/recommendations/blob/gh-pages/docs/javadoc/index.html)
+
+
 ## Авторы
 Powered by ©AYE.team
 
