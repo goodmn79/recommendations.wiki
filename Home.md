@@ -21,7 +21,7 @@
 
 **Документация проекта в формате Javadoc**
 
-[Javadoc](https://goodmn79.github.io/recommendations/javadoc/index.html)
+[Javadoc](https://goodmn79.github.io/recommendations/javadoc/docs/index.html)
 
 **Авторы**
 Powered by ©AYE.team
